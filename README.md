@@ -134,10 +134,4 @@ My goal is to bridge the gap between design vision and construction execution by
 
 I welcome opportunities to collaborate with architects, interior designers, consultants, contractors, and international design teams.
 
-Mary Grace Antonio
-Senior Interior Designer | Interior Architect | Design Coordinator
 
-📧 Email: gracenopre0308@gmail.com
-📞 Mobile: +63 969 212 3251
-
-Designing spaces. Coordinating ideas. Delivering excellence.
