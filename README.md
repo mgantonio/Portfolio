@@ -27,35 +27,35 @@ Drawing Review, QA/QC & Quality Control
 Design Team Leadership & Mentoring
 Site Coordination & Construction Support
 🛠️ Software & Technical Skills
-Category	Tools & Expertise
 CAD & BIM	AutoCAD, Autodesk Revit
 3D Modeling	SketchUp
 Graphic Design	Adobe Photoshop, Adobe InDesign
 Productivity	MS Excel, Word, PowerPoint
-Project Management	MS Project
 Documentation	IFA, Tender, IFC, Shop Drawings, As-Built Drawings
-💼 Professional Experience
-Senior Interior Designer
 
+Senior Interior Designer
 Arab Engineering Bureau (AEB) | Doha, Qatar
-October 2024 – Present
+October 2024 – April 2026
+
+Arab Engineering Bureau (AEB) | Manila Branch
+June 2026 – Present
 
 Lead interior design technical deliverables from schematic development through detailed design and IFC documentation.
 Coordinate with architectural, structural, and MEP disciplines.
 Manage FF&E, material specifications, finish schedules, and technical submittals.
 Direct and mentor design teams in preparing IFA, Tender, and IFC packages.
 Review drawings, resolve RFIs, and ensure design quality and technical compliance.
-Interior Architect
 
+Interior Architect
 BizForce | Vickers Design Group – US-Based Consultant | Remote
-September 2022 – April 2024
+September 2022 – February 2023
 
 Developed interior design contract documentation using AutoCAD and Revit.
 Produced technical drawings, annotations, and redline markups.
 Collaborated with US-based architects, designers, and contractors.
 Coordinated drawing revisions and construction documentation.
-Project Architect – Interior Fit-Out
 
+Project Architect – Interior Fit-Out
 S&T Interiors and Contracting | Lusail City, Qatar
 June 2019 – December 2020
 
@@ -63,8 +63,8 @@ Led technical reviews and coordination of interior shop drawings.
 Managed RFIs, site coordination, and as-built documentation.
 Coordinated with MEP contractors and subcontractors.
 Supported material take-offs, FF&E coordination, and technical submittals.
-Design Coordinator
 
+Design Coordinator
 ALEC Fit-Out Qatar | Doha, Qatar
 May 2017 – March 2019
 
@@ -72,8 +72,8 @@ Coordinated interior design and shop drawing production.
 Supervised drafting teams and ensured timely technical deliverables.
 Managed RFIs, subcontractor submissions, and design revisions.
 Coordinated with quantity surveyors, site engineers, and subcontractors.
-Interior Design Coordinator
 
+Interior Design Coordinator
 AL ALI Engineering | Doha, Qatar
 September 2016 – April 2017
 
@@ -81,8 +81,8 @@ Served as Technical Lead for interior design deliverables.
 Managed drawing registers, production schedules, and CAD teams.
 Reviewed shop drawings and coordinated architectural and MEP integration.
 Managed technical documentation, BOQs, and RFIs.
-Technical Architect – Interior Fit-Out
 
+Technical Architect – Interior Fit-Out
 BLUU Qatar SPC | Doha, Qatar
 November 2013 – August 2016
 
@@ -90,8 +90,8 @@ Led technical design and interior construction documentation.
 Supervised technical teams and shop drawing production.
 Coordinated FF&E, material specifications, and multidisciplinary requirements.
 Supported project execution through technical workshops and site inspections.
-Interior Package Coordinator / Senior Draftsman
 
+Interior Package Coordinator / Senior Draftsman
 Poltrona Frau Qatar | Doha, Qatar
 October 2012 – November 2013
 
@@ -124,14 +124,13 @@ Experienced in leading and mentoring multidisciplinary drafting and design teams
 Strong understanding of construction detailing, joinery, FF&E, and material specifications.
 Skilled in resolving design coordination challenges across Architecture, MEP, and construction disciplines.
 Committed to technical accuracy, drawing quality, and efficient project delivery.
-🤝 Professional Philosophy
 
+🤝 Professional Philosophy
 I believe successful interior architecture combines creativity, functionality, technical precision, and collaboration.
 
 My goal is to bridge the gap between design vision and construction execution by producing coordinated, practical, and high-quality design solutions.
 
 📬 Let's Connect
-
 I welcome opportunities to collaborate with architects, interior designers, consultants, contractors, and international design teams.
 
 
