@@ -1,12 +1,6 @@
 Mary Grace Antonio
+
 Senior Interior Designer | Interior Architect | Design Coordinator
-
-📍 Philippines | 🌍 International Project Experience
-📧 gracenopre0308@gmail.com
-📞 +63 969 212 3251
-
-👋 About Me
-
 I am a Senior Interior Designer and Interior Architect with over 10 years of international experience in interior architecture, high-end fit-out projects, technical design documentation, and multidisciplinary design coordination.
 
 Throughout my career, I have contributed to diverse projects across Qatar, Saudi Arabia, Oman, and international collaborations, working on commercial, residential, cultural, hospitality, retail, and infrastructure developments.
